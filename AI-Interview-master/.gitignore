@@ -1,0 +1,80 @@
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+build/
+.next/
+
+# Frontend
+ai-interviewsim/dist/
+ai-interviewsim/node_modules/
+ai-interviewsim/.next/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+env/
+ENV/
+.venv
+.Python
+*.egg-info
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.rdb
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.eslintcache
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Docker
+data/
+.dockerignore
+
+
